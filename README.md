@@ -275,6 +275,16 @@ Use **About → Report a Bug** in the application, or open a GitHub Issue. Inclu
 
 ---
 
+## Links
+
+- GitHub repository: https://github.com/dogs1231992/Fast-Remove-Empty-Directories
+- GitHub Releases: https://github.com/dogs1231992/Fast-Remove-Empty-Directories/releases
+- GitHub Sponsors: https://github.com/sponsors/dogs1231992
+- Buy Me a Coffee: https://buymeacoffee.com/dogs1231992
+- Author / bug reports: wangsh@vt.edu
+
+---
+
 ## License
 
 FRED is released under the [MIT License](LICENSE).
