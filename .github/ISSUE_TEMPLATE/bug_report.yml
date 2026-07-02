@@ -1,0 +1,62 @@
+name: Bug report
+description: Report a reproducible problem in FRED
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: FRED version
+      placeholder: "1.2026.07.01"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: run-mode
+    attributes:
+      label: How did you run FRED?
+      options:
+        - Portable EXE
+        - Python source
+    validations:
+      required: true
+  - type: dropdown
+    id: delete-mode
+    attributes:
+      label: Delete mode
+      options:
+        - Recycle Bin
+        - Permanent delete
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Please include the smallest folder structure that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log output or screenshot
+      description: Paste relevant log text, or attach the saved log file manually.

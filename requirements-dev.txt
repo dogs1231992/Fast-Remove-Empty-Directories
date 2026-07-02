@@ -1,0 +1,9 @@
+# FRED — development dependencies
+-r requirements.txt
+
+# Build
+pyinstaller>=6.0.0
+
+# Code quality / tests
+pyflakes>=3.0.0
+pytest>=8.0.0

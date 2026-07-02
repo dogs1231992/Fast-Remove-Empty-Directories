@@ -1,0 +1,27 @@
+name: Build Windows EXE
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build release EXE
+        run: .\build_exe.bat
+      - name: Upload release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FRED-windows
+          path: |
+            release/FRED.exe
+            release/FRED.exe.sha256
+            release/FRED.exe.sha512
+            release/CHECKSUMS.txt

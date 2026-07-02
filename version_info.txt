@@ -1,0 +1,28 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 2026, 7, 1),
+    prodvers=(1, 2026, 7, 1),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable(
+        '040904B0',
+        [StringStruct('CompanyName', 'Shih-Han Wang'),
+         StringStruct('FileDescription', 'FRED - Fast Remove Empty Directories'),
+         StringStruct('FileVersion', '1.2026.07.01'),
+         StringStruct('InternalName', 'FRED'),
+         StringStruct('LegalCopyright', 'Copyright (c) 2026 Shih-Han Wang'),
+         StringStruct('OriginalFilename', 'FRED.exe'),
+         StringStruct('ProductName', 'FRED - Fast Remove Empty Directories'),
+         StringStruct('ProductVersion', '1.2026.07.01')])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

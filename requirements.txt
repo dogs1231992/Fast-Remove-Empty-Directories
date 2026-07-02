@@ -1,0 +1,8 @@
+# FRED runtime dependencies
+# Core app uses Python standard library only.
+
+# Optional: enables Recycle Bin deletion mode
+send2trash>=1.8.0
+
+# Optional: enables drag-and-drop folder support
+tkinterdnd2>=0.3.0

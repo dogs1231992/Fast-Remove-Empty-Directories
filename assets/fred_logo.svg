@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="FRED logo">
+  <rect x="64" y="64" width="896" height="896" rx="180" fill="#124166"/>
+  <rect x="210" y="330" width="604" height="390" rx="70" fill="#2A8FBE"/>
+  <rect x="210" y="278" width="260" height="122" rx="55" fill="#37ACDA"/>
+  <rect x="260" y="390" width="504" height="280" rx="42" fill="none" stroke="#88DAF6" stroke-width="18" opacity="0.75"/>
+  <path d="M512 205v515M512 300H355M512 430h192M512 560H345" fill="none" stroke="#F5FAFF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="330" cy="300" r="42" fill="#88E1FF"/>
+  <circle cx="730" cy="430" r="42" fill="#88E1FF"/>
+  <circle cx="320" cy="560" r="42" fill="#88E1FF"/>
+  <circle cx="512" cy="720" r="42" fill="#F5FAFF"/>
+  <circle cx="512" cy="205" r="35" fill="#F5FAFF"/>
+  <path d="M650 195L360 835" stroke="#124166" stroke-width="74" stroke-linecap="round"/>
+  <path d="M650 195L360 835" stroke="#FF8138" stroke-width="44" stroke-linecap="round"/>
+  <path d="M620 255L405 735" stroke="#E4443D" stroke-width="16" stroke-linecap="round"/>
+  <path d="M630 210l70 25-55 45zM370 800l-70-30 55-50z" fill="#E4443D"/>
+</svg>

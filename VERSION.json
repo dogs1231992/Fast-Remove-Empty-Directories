@@ -1,0 +1,6 @@
+{
+  "version": "1.2026.07.01",
+  "release_date": "2026-07-01",
+  "release_notes": "First public release of FRED with root-chop empty-folder deletion, multi-root scanning, preview-before-delete, conservative validation, full-depth scanning, detailed scan-error logging, cooperative delete-stop behavior, local session logs, multilingual UI, README screenshots, tests, CI, Windows packaging assets, and release checksums.",
+  "download_url": "https://github.com/dogs1231992/Fast-Remove-Empty-Directories/releases/latest"
+}
